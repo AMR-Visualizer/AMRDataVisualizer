@@ -1,17 +1,51 @@
-# AMR Visualizer: A Shiny App for the Rapid Analysis of Diagnostic Antimicrobial Susceptibility Test Data
-
-**Kurtis E. Sobkowich**<sup>1</sup>, **Claudia Gisela Cobo Angel**<sup>\*,2,3</sup>, **Joshua Glass**<sup>\*,2</sup>, **Abdolreza Mosaddegh**<sup>\*,2,4</sup>, **Zvonimir Poljak**<sup>1</sup>, **Donald Szlosek**<sup>5</sup>, **J. Scott Weese**<sup>6,7</sup>, **Casey L. Cazer**<sup>2,8</sup>  
-
-<sup>1</sup> Department of Population Medicine, Ontario Veterinary College, University of Guelph  
-<sup>2</sup> Department of Clinical Sciences, College of Veterinary Medicine, Cornell University  
-<sup>3</sup> ICARS - International Centre for Antimicrobial Resistance Solutions  
-<sup>4</sup> Multidisciplinary Graduate Engineering Department, College of Engineering, Northeastern University  
-<sup>5</sup> IDEXX Laboratories Ltd.  
-<sup>6</sup> Department of Pathobiology, Ontario Veterinary College, University of Guelph  
-<sup>7</sup> Centre for Public Health and Zoonoses, Ontario Veterinary College, University of Guelph  
-<sup>8</sup> Department of Public and Ecosystem Health, College of Veterinary Medicine, Cornell University  
-
-<sub>\*These authors contributed equally to this work.</sub>
+---
+title: 'AMR Visualizer: A Shiny App for the Rapid Analysis of Diagnostic Antimicrobial Susceptibility Test Data'
+tags:
+  - R
+  - Shiny
+  - antimicrobial resistance
+  - antimicrobial susceptibility testing
+  - epidemiology
+authors:
+  - name: Kurtis E. Sobkowich
+    affiliation: "1"
+  - name: Claudia Gisela Cobo Angel
+    equal-contrib: true
+    affiliation: "2, 3"
+  - name: Joshua Glass
+    equal-contrib: true
+    affiliation: "2"
+  - name: Abdolreza Mosaddegh
+    equal-contrib: true
+    affiliation: "2, 4"
+  - name: Zvonimir Poljak
+    affiliation: "1"
+  - name: Donald Szlosek
+    affiliation: "5"
+  - name: J. Scott Weese
+    affiliation: "6, 7"
+  - name: Casey L. Cazer
+    affiliation: "2, 8"
+affiliations:
+  - name: Department of Population Medicine, Ontario Veterinary College, University of Guelph
+    index: 1
+  - name: Department of Clinical Sciences, College of Veterinary Medicine, Cornell University
+    index: 2
+  - name: ICARS - International Centre for Antimicrobial Resistance Solutions
+    index: 3
+  - name: Multidisciplinary Graduate Engineering Department, College of Engineering, Northeastern University
+    index: 4
+  - name: IDEXX Laboratories Ltd.
+    index: 5
+  - name: Department of Pathobiology, Ontario Veterinary College, University of Guelph
+    index: 6
+  - name: Centre for Public Health and Zoonoses, Ontario Veterinary College, University of Guelph
+    index: 7
+  - name: Department of Public and Ecosystem Health, College of Veterinary Medicine, Cornell University
+    index: 8
+date: 17 December 2026
+bibliography: references.bib
+---
 
 # Summary
 
@@ -27,8 +61,7 @@ Antimicrobial susceptibility test (AST) data from diagnostic laboratories are a 
 
 # State of the Field
 
-Existing AMR tools fall into three groups. The `AMR` R package [@JSSv104i03] is a peer-reviewed library for taxonomy resolution, EUCAST/CLSI interpretation, and resistance analysis. It accepts data in many formats, but only through user-written code. WHONET (<https://whonet.org>) is a free, widely adopted Windows desktop application that supports EUCAST and CLSI human and veterinary breakpoints and imports data from laboratory systems through its separate BacLink utility. Shiny applications such as RadaR (<https://github.com/ceefluz/radar>) target hospital stewardship data, and others visualize public datasets such as ATLAS.
-
+Existing AMR tools fall into three groups. The `AMR` R package [@JSSv104i03] is a peer-reviewed library for taxonomy resolution, EUCAST/CLSI interpretation, and resistance analysis. It accepts data in many formats, but only through user-written code. WHONET (<https://whonet.org>) is a free, widely adopted Windows desktop application that supports EUCAST and CLSI human and veterinary breakpoints and imports data from laboratory systems through its separate BacLink utility. Shiny applications such as RadaR (<https://github.com/ceefluz/radar>) target hospital stewardship data, and others visualize public datasets such as ATLAS. We built a separate application because, to our knowledge, none of these combines no-code import, cleaning, and analysis of varied laboratory files in one open-source workflow. Our app builds on the `AMR` package's methods.
 
 # Approach
 
@@ -105,14 +138,14 @@ The AMR Visualizer is under active development, with continuous enhancements aim
 
 The application is accessible through the following channels:
 
--   **Docker Image:**\
-    `ksobkowich/amrdata-visualizer`\
--   **Source Code:**\
-    Available on [GitHub](https://github.com/ksobkowich/AMRDataVisualizer) under the MIT License.\
-    **Run Locally:**\
-    Clone the repository or launch directly in R using:\
-    `shiny::runGitHub("ksobkowich/AMRDataVisualizer")`\
--   **Demonstration Video:**\
+-   **Docker Image:**
+    `ksobkowich/amrdata-visualizer`
+-   **Source Code:**
+    Available on [GitHub](https://github.com/ksobkowich/AMRDataVisualizer) under the MIT License.
+    **Run Locally:**
+    Clone the repository or launch directly in R using:
+    `shiny::runGitHub("ksobkowich/AMRDataVisualizer")`
+-   **Demonstration Video:**
     A walkthrough is available on [YouTube](https://www.youtube.com/watch?v=QYW0U3wZqoQ&ab_channel=KurtisSobkowich).
 
 The application comes pre-loaded with sample data to help users explore its features and functionality.
